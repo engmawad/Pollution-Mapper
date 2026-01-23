@@ -101,7 +101,3 @@ MQ-135 Sensor| Air quality / gas detection
 - Health and safety monitoring
 - Urban research projects
 
-
-📄 License
-
-(Optional) Add license info here)
